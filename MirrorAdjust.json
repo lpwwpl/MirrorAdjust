@@ -1,0 +1,63 @@
+{
+    "A0": 1.0019999999999998,
+    "C0": 91.4,
+    "E": 0.15100000000000002,
+    "H": 95,
+    "R": 85,
+    "Y1": 0.04,
+    "cOffset": 0.49,
+    "converged": true,
+    "dOffset": 0.51,
+    "deltaTotal": 153.65715264637166,
+    "diameterA": 180.4474,
+    "diameterB": 180.4382,
+    "diameterC": 180.444,
+    "diameterD": 180.4586,
+    "finalDelta": 141.728178,
+    "iterationCount": 3,
+    "iterations": [
+        {
+            "clockwise": true,
+            "cumulativeDelta": 147.69266554511884,
+            "hasDelta": true,
+            "manual": false,
+            "round": 1,
+            "signedDelta": 147.69266554511884,
+            "zA": 10.338,
+            "zB": 10.406,
+            "zC": 10.398,
+            "zD": 10.355
+        },
+        {
+            "clockwise": false,
+            "cumulativeDelta": 141.72817844386603,
+            "hasDelta": true,
+            "manual": false,
+            "round": 2,
+            "signedDelta": -5.9644871012528276,
+            "zA": 10.407,
+            "zB": 10.34,
+            "zC": 10.368,
+            "zD": 10.375
+        },
+        {
+            "clockwise": false,
+            "cumulativeDelta": 141.72817844386603,
+            "hasDelta": false,
+            "manual": false,
+            "round": 3,
+            "signedDelta": 0,
+            "zA": 10.407,
+            "zB": 10.34,
+            "zC": 10.371,
+            "zD": 10.371
+        }
+    ],
+    "signedDeltaTotal": 141.72817844386603,
+    "theta": 0.022581,
+    "tolerance": 0.002,
+    "zA": 10.407,
+    "zB": 10.34,
+    "zC": 10.371,
+    "zD": 10.371
+}
